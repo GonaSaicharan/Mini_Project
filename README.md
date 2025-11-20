@@ -1,4 +1,4 @@
-# SQL Mini Project – 21 Days Challenge (IDC)
+# SQL Mini Project – SQL 21 Days Challenge (Indian Data Community)
 
 This mini-project contains all the SQL tasks, queries, and analysis completed during the **Indian Data Club 21-Day SQL Challenge**.  
 The goal of this project is to practice SQL through consistent daily problem-solving and build a strong foundation in querying real datasets.
