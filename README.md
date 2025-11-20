@@ -25,9 +25,16 @@ To treat the 21-day challenge as a mini-project that documents:
 - Hands-on practice  
 - Learning in public  
 
-## 📘 How to Use
-Open the `.sql`, `.xlsx`, or `.csv` files to check the solution for each day's challenge.  
-Anyone learning SQL can use this as a reference or practice guide.
+## 📂 Datasets
+
+This mini-project uses the Pizza Sales dataset provided for the Indian Data Club SQL Challenge.
+You can download all four CSV files below:
+
+- order_details.csv
+- orders.csv
+- pizza_types.csv
+- pizzas.csv
+
 
 ## 🙌 Acknowledgements
 Thanks to **Indian Data Club** and **DPDzero** for creating this structured SQL challenge.
