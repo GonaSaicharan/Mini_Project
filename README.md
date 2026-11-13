@@ -3,14 +3,14 @@
 This mini-project contains all the SQL tasks, queries, and analysis completed during the **Indian Data Club 21-Day SQL Challenge**.  
 The goal of this project is to practice SQL through consistent daily problem-solving and build a strong foundation in querying real datasets.
 
-## 📂 Project Contents
+## Project Contents
 - Daily challenge SQL queries  
 - Practice query solutions  
 - Clean dataset submissions  
 - Simple relational analysis examples  
 - Final cleaned submission files (XLSX/CSV)
 
-## 🛠 Skills Practiced
+## Skills Practiced
 - Data filtering and sorting  
 - GROUP BY and HAVING  
 - JOIN operations  
@@ -18,14 +18,14 @@ The goal of this project is to practice SQL through consistent daily problem-sol
 - Subqueries  
 - Basic data analysis using SQL  
 
-## 🎯 Objective
+## Objective
 To treat the 21-day challenge as a mini-project that documents:
 - Consistency  
 - SQL query improvement  
 - Hands-on practice  
 - Learning in public  
 
-## 📂 Datasets
+## Datasets
 
 This mini-project uses the Pizza Sales dataset provided for the Indian Data Club SQL Challenge.
 You can download all four CSV files below:
@@ -36,5 +36,5 @@ You can download all four CSV files below:
 - pizzas.csv
 
 
-## 🙌 Acknowledgements
+## Acknowledgements
 Thanks to **Indian Data Club** and **DPDzero** for creating this structured SQL challenge.
